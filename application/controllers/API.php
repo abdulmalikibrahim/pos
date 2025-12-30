@@ -5,8 +5,8 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 class API extends MY_Controller {
 
 	// 💡 GANTI DENGAN SECRET KEY LO
-    private $xendit_secret_key = 'xnd_development_dVlbJqFUaTWzlBqmcQ5A1fh4wWWe7wV9bsv6Ihp9WGyv2zKSsj4YKM3Bek1D8';
-	// private $xendit_secret_key = 'xnd_production_uVFuTtLf749b8Nb2vHEWGK1180JAPmZFuGVs378jVNy1kHusNBDmwJRNwIuMwQ';
+    private $xendit_secret_key = '';
+	// private $xendit_secret_key = '';
     private $base_url = 'https://api.xendit.co/qr_codes';
 
     public function __construct() {
