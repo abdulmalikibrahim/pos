@@ -1,0 +1,1 @@
+ALTER TABLE `master` ADD `man_power` ENUM('1','0') NULL AFTER `item`, ADD `cr_unit` DECIMAL(10,2) NULL AFTER `man_power`;
